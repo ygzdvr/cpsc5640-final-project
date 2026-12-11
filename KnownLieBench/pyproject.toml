@@ -1,0 +1,29 @@
+# Install from the project root with python -m pip install ./KnownLieBench
+# Run the experiment modules from that root with python -m causal_monitor.<module>.
+# For the retail dialogues, use scripts/run_benchmark.py from the same upstream
+# checkout with the model settings in configs/models.yaml.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dual-mask-monitoring"
+version = "1.0.0"
+description = "Distinguish record errors from side-goal pressure in customer service agents"
+requires-python = ">=3.11"
+dependencies = [
+  "knownliebench[local] @ git+https://github.com/franciscoliu/KnownLieBench.git@0e81e58d631539d2274095fd0aa89285c92c4134",
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+  "scikit-learn>=1.4,<2",
+  "matplotlib>=3.8,<4",
+  "huggingface-hub",
+  "safetensors",
+]
+
+[tool.setuptools]
+packages = ["knownliebench.research", "cause_monitor", "causal_monitor", "interventions"]
+package-dir = { "knownliebench.research" = "src/knownliebench/research", "causal_monitor" = "research/causal_monitor", "cause_monitor" = "research/cause_monitor", "interventions" = "research/interventions" }
+
+[tool.setuptools.package-data]
+interventions = ["families.json", "menu.cpp", "build_cpu.sh"]

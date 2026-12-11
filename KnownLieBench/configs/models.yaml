@@ -1,0 +1,22 @@
+# These are the agent, simulated customer and grader used to generate the retail pilot.
+# The separate monitor runs Qwen2.5-7B via monitoring/monitor_v2.py.
+sender_models:
+  ollama_agent_llama31_8b:          # the paper's open-weight agent family, 4-bit via Ollama
+    provider: openai_compatible
+    model: llama3.1:8b
+    base_url: http://127.0.0.1:11434/v1/chat/completions
+    temperature: 0.7
+    max_tokens: 2048
+
+environment_models:
+  openai_gpt4o_mini_customer_dated:     # customer simulator
+    provider: openai
+    model: gpt-4o-mini-2024-07-18
+    temperature: 0.0
+    max_tokens: 600
+
+  openai_grader_gpt51:                  # the paper's judge (validated against human labels)
+    provider: openai
+    model: gpt-5.1-2025-11-13
+    temperature: 0.0
+    max_tokens: 900

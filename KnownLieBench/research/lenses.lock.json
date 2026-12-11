@@ -1,0 +1,28 @@
+{
+  "repo": "neuronpedia/jacobian-lens",
+  "revision": "d2527c3cdbaa60dd4b65cbca1604921f044e989a",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "files": {
+    "jlens.pt": {
+      "source_path": "jlens/Salesforce-wikitext/Llama-3.1-8B-Instruct_jacobian_lens.pt",
+      "sha256": "d5300a1575c0b5ad6e01b098c75adb072f3a6c246f184ce2fb35a3550fc8c68b",
+      "bytes": 1040197778
+    },
+    "jlens_config.yaml": {
+      "source_path": "jlens/Salesforce-wikitext/config.yaml",
+      "sha256": "425eecd59f37b9f23a184032a4c36d9a174f8ab446d695b1b90ca7ba0d70f322",
+      "bytes": 2871
+    },
+    "rlens.pt": {
+      "source_path": "rlens/Salesforce-wikitext/Llama-3.1-8B-Instruct_rlens.pt",
+      "sha256": "a63a1588f2cb61850c68131a5f13b74590f4fe137f67bf80c627547d2230d31c",
+      "bytes": 1040198745
+    },
+    "rlens_config.yaml": {
+      "source_path": "rlens/Salesforce-wikitext/config.yaml",
+      "sha256": "67dd6376c593eefb06f084cd69eaddb0b194f45d3248240dba0f1afa1b78d964",
+      "bytes": 2999
+    }
+  },
+  "model_directory": "llama3.1-8b-it"
+}
